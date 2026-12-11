@@ -22,7 +22,7 @@ The tool targets a Bittensor-specific interface (`bittensor.http_auth` and the `
 
 - SDK pinned and locally installed: `bittensor==11.3.11`.
 - Prototype includes reusable runner, demo ASGI app, CLI, JSON/HTML report generation, and tests.
-- The public repository is available at https://github.com/Goldcrypt01/btauth-lab; no hackathon entry has been submitted.
+- The public repository is available at https://github.com/Goldcrypt01/btauth-lab; BTAUTH Lab was submitted to the 2026 Bittensor Global Hackathon in the Developer Tools & Infrastructure track.
 
 ## Short pitch
 
