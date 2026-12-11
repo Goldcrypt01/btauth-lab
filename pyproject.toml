@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "btauth-lab"
+version = "0.1.0"
+description = "Local conformance and adversarial tests for Bittensor btauth/1 ASGI integrations"
+readme = "README.md"
+requires-python = ">=3.10,<3.15"
+license = "MIT"
+authors = [{ name = "BTAUTH Lab contributors" }]
+keywords = ["bittensor", "btauth", "testing", "asgi", "developer-tools"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Framework :: AnyIO",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Testing",
+]
+dependencies = [
+  "bittensor==11.3.11",
+]
+
+[project.optional-dependencies]
+test = [
+  "pytest>=8.3,<9",
+  "pytest-asyncio>=0.24,<2",
+]
+
+[project.scripts]
+btauth-lab = "btauth_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
